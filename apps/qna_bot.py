@@ -6,10 +6,10 @@ out = StrOutputParser();
 
 
 from langchain_google_genai import ChatGoogleGenerativeAI
-# llm = ChatGoogleGenerativeAI(model="gemini-3.6-flash"); 
+llm = ChatGoogleGenerativeAI(model="gemini-3.6-flash"); 
 
-from langchain_groq import ChatGroq
-llm = ChatGroq(model="openai/gpt-oss-120b",);
+# from langchain_groq import ChatGroq
+# llm = ChatGroq(model="openai/gpt-oss-120b",);
 
 import streamlit as st
 
@@ -48,3 +48,4 @@ if query:
 #     text = out.invoke(res);
 #     print("AI : ", text, "\n")
 
+# RUN this file ==> streamlit run qna_bot.py
